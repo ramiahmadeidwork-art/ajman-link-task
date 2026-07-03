@@ -1,0 +1,31 @@
+.hero {
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+  position: relative;
+  background-color: rgba(0, 0, 0, 0.3); /* soft overlay */
+  background-blend-mode: darken;
+}
+
+.heroContent {
+  background: rgba(0, 0, 0, 0.55); /* darker box for text */
+  padding: 30px 40px;
+  border-radius: 12px;
+  max-width: 600px;
+}
+
+.heroTitle {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #ffffff; /* pure white for contrast */
+}
+
+.heroSubtitle {
+  font-size: 1.3rem;
+  color: #f0f0f0; /* softer white for readability */
+}
