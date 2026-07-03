@@ -16,6 +16,10 @@ export default function Hero() {
         <p className={styles.heroSubtitle}>
           Discover the beauty, culture, and experiences of Ajman.
         </p>
+
+        <a href="#features" className={styles.heroButton}>
+          Get Started
+        </a>
       </div>
     </section>
   );

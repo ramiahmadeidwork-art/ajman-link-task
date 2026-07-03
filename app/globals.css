@@ -57,3 +57,6 @@ section {
 .card:hover {
   transform: translateY(-5px);
 }
+html {
+  scroll-behavior: smooth;
+}
