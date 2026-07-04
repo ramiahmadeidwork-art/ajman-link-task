@@ -37,6 +37,9 @@
   object-fit: cover;
   border-radius: 10px;
   margin-bottom: 15px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 /* Title */
@@ -54,7 +57,7 @@
   line-height: 1.5;
 }
 
-/*  Mobile Responsive */
+/* Mobile Responsive */
 @media (max-width: 900px) {
   .featuresGrid {
     grid-template-columns: repeat(2, 1fr);

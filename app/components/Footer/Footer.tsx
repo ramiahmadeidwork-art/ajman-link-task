@@ -30,9 +30,10 @@ export default function Footer() {
         <div className={styles.footerColumn}>
           <h4>Follow Us</h4>
           <ul>
-            <li><a href="#">Instagram</a></li>
-            <li><a href="#">Twitter</a></li>
-            <li><a href="#">Facebook</a></li>
+            <li><a href="https://www.instagram.com/ajmanlink/
+" target="_blank">Instagram</a></li>
+            <li><a href="https://twitter.com/ajmanlink" target="_blank">Twitter</a></li>
+            <li><a href="https://www.facebook.com/ajmanlink/" target="_blank">Facebook</a></li>
           </ul>
         </div>
       </div>

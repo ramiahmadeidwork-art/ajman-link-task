@@ -23,7 +23,7 @@ export default function Navbar() {
         <li><a href="#hero">Home</a></li>
         <li><a href="#features">Explore</a></li>
         <li><a href="#signup">Join Us</a></li>
-        <li><a href="#footer">Contact</a></li>
+        <li><a href="#contact">Contact Us</a></li>
       </ul>
     </nav>
   );

@@ -17,7 +17,7 @@ export default function Hero() {
           Discover the beauty, culture, and experiences of Ajman.
         </p>
 
-        <a href="#features" className={styles.heroButton}>
+        <a href="#signup" className={styles.heroButton}>
           Get Started
         </a>
       </div>
