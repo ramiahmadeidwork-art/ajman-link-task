@@ -15,7 +15,7 @@ export default function Footer() {
             <li><a href="#hero">Home</a></li>
             <li><a href="#features">Features</a></li>
             <li><a href="#signup">Signup</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a href="#contact">Contact Us</a></li>
           </ul>
         </div>
 

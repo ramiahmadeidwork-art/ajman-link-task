@@ -8,6 +8,8 @@ export default function Signup() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [confirmPassword, setConfirmPassword] = useState("");
+  const [showPassword, setShowPassword] = useState(false);
+  const [showConfirm, setShowConfirm] = useState(false);
   const [errors, setErrors] = useState<string[]>([]);
   const [submitted, setSubmitted] = useState(false);
 
@@ -16,15 +18,11 @@ export default function Signup() {
     const trimmed = email.trim().toLowerCase();
     if (!trimmed) return false;
     if (trimmed.length > 254) return false;
-    const regex =
-      /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+    const regex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
     return regex.test(trimmed);
   };
 
-  const validateName = (name: string) => {
-    const regex = /^[A-Za-z ]{6,}$/;
-    return regex.test(name);
-  };
+  const validateName = (name: string) => /^[A-Za-z ]{6,}$/.test(name);
 
   const validatePassword = (password: string) => {
     // Minimum 12 chars, at least one uppercase, lowercase, number, and special char
@@ -88,21 +86,37 @@ export default function Signup() {
             className={styles.signupInput}
           />
 
-          <input
-            type="password"
-            placeholder="Create a password"
-            value={password}
-            onChange={(e) => setPassword(e.target.value)}
-            className={styles.signupInput}
-          />
+          <div className={styles.passwordField}>
+            <input
+              type={showPassword ? "text" : "password"}
+              placeholder="Create a password"
+              value={password}
+              onChange={(e) => setPassword(e.target.value)}
+              className={styles.signupInput}
+            />
+            <span
+              className={styles.toggleEye}
+              onClick={() => setShowPassword(!showPassword)}
+            >
+              {showPassword ? "🙈" : "👁️"}
+            </span>
+          </div>
 
-          <input
-            type="password"
-            placeholder="Confirm your password"
-            value={confirmPassword}
-            onChange={(e) => setConfirmPassword(e.target.value)}
-            className={styles.signupInput}
-          />
+          <div className={styles.passwordField}>
+            <input
+              type={showConfirm ? "text" : "password"}
+              placeholder="Confirm your password"
+              value={confirmPassword}
+              onChange={(e) => setConfirmPassword(e.target.value)}
+              className={styles.signupInput}
+            />
+            <span
+              className={styles.toggleEye}
+              onClick={() => setShowConfirm(!showConfirm)}
+            >
+              {showConfirm ? "🙈" : "👁️"}
+            </span>
+          </div>
 
           {errors.length > 0 && (
             <ul className={styles.signupErrors}>
