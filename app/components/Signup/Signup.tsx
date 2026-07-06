@@ -69,7 +69,7 @@ export default function Signup() {
 
     setLoading(true);
 
-    // Fake API call
+    //  API call
     await new Promise((resolve) => setTimeout(resolve, 1500));
 
     setLoading(false);
